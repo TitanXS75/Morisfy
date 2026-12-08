@@ -1,6 +1,6 @@
-# Morsify — Morse Code Translator & BLE Transmitter
+# Morsify — Morse Code Translator 
 
-A modern, feature-rich Morse code learning and communication tool with Web Audio playback and Bluetooth Low Energy (BLE) transmission capabilities. Works offline and supports real-time translation, interactive learning, and wireless communication.
+A modern, feature-rich Morse code learning and communication tool with Web Audio playback. Works offline and supports real-time translation and interactive learning
 
 ## ✨ Features
 
